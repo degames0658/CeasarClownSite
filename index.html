@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMILE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="laba1 full" id="laba1">
+        <header>
+          <a href="#kupit">Покупка</a>
+          <a href="#laba4">Наши заводы</a>
+          <a href="#laba3">SMILE</a>
+          <a href="#laba2">Цезарь Клауд</a>
+          <a href="#laba1">Пан хазард</a>
+        </header>
+        <div class="okno">
+          <p class="okno2">Пан хазард</p>
+        </div>
+        <div class="text1">
+          <p>
+            Великий Пан Хазард. именно на этом острове делаются велике фрукты
+            SMILE от великого Цезаря Клауда.
+          </p>
+        </div>
+      </div>
+      <div class="laba2 full" id="laba2">
+        <div class="ceasar">
+          <img
+            src="ceasar.png"
+            alt="ceasar clown"
+            onclick="cesares.showModal()"
+          />
+          <p>Цезарь Клауд</p>
+        </div>
+        <p class="text1">
+          Цезарь Клауд - Учёный работающий в лаборатории в Пан Хазарде, он в
+          союзе с другими учёнными создал фрукт под названием SMILE.
+        </p>
+        .
+      </div>
+      <div class="laba3 full" id="laba3">
+        <p class="text1">
+          SMILE - это фрукты (или же Дьявольские фрукты) которые были
+          синтезированны с помощью "SAD", при Съедании такого фрукта вы сможете
+          превращатся в ЖИВОТНЫХ.
+        </p>
+        <div class="okno">
+          <p class="okno2 okno3">3 Научный Иследовательский Институт</p>
+          <p class="okno2 okno3">Цезаря Клауда</p>
+        </div>
+        <div class="smile">
+          <img src="smile.png" class="smile2" alt="smile" />
+          <p>SMILE</p>
+        </div>
+      </div>
+      <div class="laba4 full" id="laba4">
+        <p class="text1">
+          Мы настолько популярны что у нас есть феллиалы на разных островах
+          таких как: Дрессроза, Пироженный остров, Вано
+        </p>
+        <div class="ostrovacon">
+          <button title="Впёрёд" id="pravo">
+            <img src="pravo.svg" alt="" />
+          </button>
+          <div class="slider">
+            <div class="ostrova">
+              <div class="ostrova3">
+                <img class="ostrova2" src="dressroza.png" alt="dressroza" />
+                <p>Дрессроза</p>
+              </div>
+              <div class="ostrova3">
+                <img class="ostrova2" src="totland.png" alt="totland" />
+                <p>Пироженный остров</p>
+              </div>
+              <div class="ostrova3">
+                <img class="ostrova2" src="vano.png" alt="vano" />
+                <p>Вано</p>
+              </div>
+            </div>
+          </div>
+          <button title="Назад" id="levo"><img src="levo.svg" alt="" /></button>
+        </div>
+      </div>
+      <div class="kupit full" id="kupit">
+        <h1 class="hotite">Хотите купить?</h1>
+        <div class="pokupka">
+          <div class="kartinkii">
+            <div>
+              <img class="kartinka1" src="smile2.png" alt="" />
+            </div>
+            <div class="melkie">
+              <img src="smile2.png" alt="" />
+              <img src="smile3.png" alt="" />
+              <img src="smilerastet.png" alt="" />
+            </div>
+          </div>
+          <div class="textii">
+            <div class="tovarn">
+              <p>SMILE</p>
+            </div>
+            <div class="tovaro">
+              <p>
+                Фрукт SMILE обладает типом ЗОАН может превратить в животных или
+                ещё вы можете его хранить как хороший аксесуар, он не гниёт и
+                выглядит приятно.
+              </p>
+            </div>
+            <div class="cena">
+              <p>9000 Б</p>
+            </div>
+            <div class="knopka">
+              <button title="Купить" onclick="dialogg.showModal()">
+                Купить
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <dialog id="dialogg">
+      <form action="">
+        <div>
+          <button
+            type="button"
+            title="Выйти"
+            class="cyi"
+            onclick="dialogg.close()"
+          >
+            X
+          </button>
+
+          <input
+            type="text"
+            id="nomerInput"
+            placeholder="Номер карты"
+            maxlength="16"
+            title="Номер карты"
+          />
+          <input
+            type="text"
+            id="nameInput"
+            placeholder="Имя держателя карты"
+            title="Имя держателя карты"
+          />
+          <input
+            type="text"
+            id="dataokInput"
+            placeholder="Месяц и год конца карты"
+            title="Месяц и год окончания карты"
+          />
+          <button type="reset" class="continue" onclick="dialogg.close()">Продолжить</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="cesares">
+      <div class="cesares">
+        <button title="Назад" id="levoo">
+          <img src="levo.svg" alt="" />
+        </button>
+        <div class="ceasarSlider">
+          <div class="ceasarImgs">
+            <img src="ceasar2.png" alt="" />
+            <img src="ceasar3.png" alt="" />
+            <img src="ceasar4.png" alt="" />
+          </div>
+        </div>
+        <button title="Впёрёд" id="pravoo">
+          <img src="pravo.svg" alt="" />
+        </button>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
